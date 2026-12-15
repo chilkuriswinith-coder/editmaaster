@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Builds & caches
+dist/
+build/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+clean-repo-files/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs, archives & OS
+*.log
+*.zip
+.DS_Store
+Thumbs.db

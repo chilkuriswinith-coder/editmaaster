@@ -1,0 +1,11 @@
+THE 2BHK VERSE — GROUPED UPLOAD GUIDE
+======================================
+
+Extract all 5 GROUP_*.zip files into the SAME folder (or extract each zip and upload its contents batch-by-batch in GitHub Web UI -> Add file -> Upload files).
+Every zip preserves exact repository folder paths.
+
+- GROUP_1_root_and_packages.zip (22 files)
+- GROUP_2_backend_api.zip (28 files)
+- GROUP_3_web_core_and_3d.zip (41 files)
+- GROUP_4_web_components_and_pages.zip (44 files)
+- GROUP_5_tests_and_docs.zip (26 files)

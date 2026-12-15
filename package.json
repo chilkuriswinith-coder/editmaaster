@@ -1,0 +1,17 @@
+{
+  "name": "the-2bhk-verse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "THE 2BHK VERSE — New Year. New Skill. Create. Learn. Master.",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @2bhk/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  }
+}
