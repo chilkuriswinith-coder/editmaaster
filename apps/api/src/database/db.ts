@@ -61,14 +61,17 @@ export function createDatabase(connectionString = env.DATABASE_URL): DbClient {
         : undefined,
   });
 
-  return {
+    return {
     isInMemory: false,
     async query<T extends QueryResultRow = QueryResultRow>(
       text: string,
       params: unknown[] = []
     ): Promise<QueryResult<T>> {
-      const res = await pool.query<T>(text, params);
-      return { rows: res.rows, rowCount: res.rowCount ?? res.rows.length };
+      const raw =
+        params.length > 0 ? await pool.query<T>(text, params) : await pool.query<T>(text);
+      const last = Array.isArray(raw) ? raw[raw.length - 1] : raw;
+      const rows = last?.rows ?? [];
+      return { rows, rowCount: last?.rowCount ?? rows.length };
     },
     async close(): Promise<void> {
       await pool.end();
